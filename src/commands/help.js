@@ -8,7 +8,7 @@ const CATEGORIES = {
   '🎭 Roles': ['promo', 'demo'],
   '🎫 Tickets': ['ticket-panel', 'ticket-panel-edit', 'ticket-open', 'add', 'transfer', 'ticket-close'],
   '🤝 Middleman': ['mm', 'auto-vouch', 'vouch-import', 'vouch-channel'],
-  '🧰 Utility': ['help', 'messager', 'messager-stop', 'xd', 'avatar', 'serverinfo', 'say', 'announce', 'embed', 'afk'],
+  '🧰 Utility': ['help', 'messager', 'messager-stop', 'xd', 'avatar', 'serverinfo', 'say', 'announce', 'embed', 'dealpost', 'afk'],
   '🎲 Fun': ['eightball', 'roll', 'poll', 'lol'],
 };
 
