@@ -73,21 +73,19 @@ module.exports = {
       return interaction.reply({ content: 'The attachment must be an image (png, jpg, gif, webp).', ephemeral: true });
     }
 
-    const now = Math.floor(Date.now() / 1000);
     const fields = [
       { name: '🤝 With', value: clip(partner), inline: true },
       { name: '📦 Item', value: clip(item), inline: true },
-      { name: '🕒 Completed', value: `<t:${now}:F>`, inline: true },
       { name: '📤 Given', value: clip(given), inline: false },
     ];
     if (fees) fields.push({ name: '💸 Fees', value: clip(fees), inline: true });
-    fields.push({ name: '👤 Completed By', value: `${interaction.user} (${interaction.user.tag})`, inline: true });
+    fields.push({ name: '🛡️ Handled By', value: `${interaction.user}`, inline: true });
     if (info) fields.push({ name: '📝 Additional Info', value: clip(info), inline: false });
 
     const embed = new EmbedBuilder()
       .setTitle('✅ DEAL COMPLETED')
       .setColor(COLOR)
-      .setDescription(`A deal between **${partner}** and ${interaction.user} has been completed successfully.`)
+      .setDescription('Deal completed successfully.')
       .addFields(fields)
       .setTimestamp();
 
